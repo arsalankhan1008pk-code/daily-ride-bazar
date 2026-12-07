@@ -1,4 +1,4 @@
-const CACHE_NAME = "sassta-bazar-v2";
+const CACHE_NAME = "daily-ride-bazar-v2";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
