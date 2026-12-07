@@ -1,7 +1,7 @@
 {
-  "name": "Sassta Bazar",
-  "short_name": "Sassta Bazar",
-  "description": "Har Zaroorat Ek Bazar - Sassta Bazar",
+  "name": "Daily Ride Bazaar",
+  "short_name": "Daily Ride Bazaar",
+  "description": "Har Zaroorat Ek Bazar - Daily Ride Bazaar",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
